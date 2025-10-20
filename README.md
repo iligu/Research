@@ -1,4 +1,4 @@
-<img width="468" height="61" alt="image" src="https://github.com/user-attachments/assets/02d0e7f2-09d5-4b42-a4cd-646298871c25" /># High School Research
+# High School Research
 1. IB Mathematics Extended Essay – 4000-word essay analyzing the following research question:
 
 *How can a spherical Earth be represented mathematically on a two-dimensional map to maximise accuracy based on representation of angle and area by comparing Mercator and Lambert Equal Area Projections?*
